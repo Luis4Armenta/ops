@@ -1,0 +1,6 @@
+@Operadores_HostAddress = http://localhost:5055
+
+GET {{Operadores_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

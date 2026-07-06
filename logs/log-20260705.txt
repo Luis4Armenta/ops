@@ -1,0 +1,441 @@
+2026-07-05 17:48:45.265 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 17:48:45.303 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 17:48:45.304 -06:00 [INF] Hosting environment: Development
+2026-07-05 17:48:45.305 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 17:50:00.071 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/api/Operadores - application/json 123
+2026-07-05 17:50:00.105 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 17:50:00.110 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 17:50:00.152 -06:00 [INF] Route matched with {action = "PostOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] PostOperador(Operadores.Models.OperadorCarretero) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 17:50:01.081 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 17:50:01.093 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.PostOperador (Operadores) in 936.7712ms
+2026-07-05 17:50:01.095 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 17:50:01.100 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 1031.5101ms
+2026-07-05 17:50:03.716 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/api/Operadores - application/json 123
+2026-07-05 17:50:03.719 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 17:50:03.720 -06:00 [INF] Route matched with {action = "PostOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] PostOperador(Operadores.Models.OperadorCarretero) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 17:50:03.729 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 17:50:03.731 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.PostOperador (Operadores) in 9.3155ms
+2026-07-05 17:50:03.732 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 17:50:03.734 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 18.855ms
+2026-07-05 17:58:50.885 -06:00 [INF] Application is shutting down...
+2026-07-05 18:02:17.702 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:02:17.736 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:02:17.737 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:02:17.738 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:02:56.489 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger - null null
+2026-07-05 18:02:56.522 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger - 302 0 null 32.678ms
+2026-07-05 18:02:56.527 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - null null
+2026-07-05 18:02:56.593 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - 200 null text/html; charset=utf-8 66.3882ms
+2026-07-05 18:02:57.313 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/openapi/v1.json - null null
+2026-07-05 18:02:57.319 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:02:57.322 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:02:57.481 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:02:57.484 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/openapi/v1.json - 200 null application/json;charset=utf-8 171.2155ms
+2026-07-05 18:05:10.026 -06:00 [INF] Application is shutting down...
+2026-07-05 18:05:16.192 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:05:16.227 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:05:16.228 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:05:16.229 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:05:19.832 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - null null
+2026-07-05 18:05:19.912 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - 200 null text/html; charset=utf-8 81.3841ms
+2026-07-05 18:05:20.363 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/openapi/v1.json - null null
+2026-07-05 18:05:20.386 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:05:20.395 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:05:20.550 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:05:20.554 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/openapi/v1.json - 200 null application/json;charset=utf-8 192.2441ms
+2026-07-05 18:05:36.888 -06:00 [INF] Application is shutting down...
+2026-07-05 18:07:38.015 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:07:38.047 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:07:38.049 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:07:38.050 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:09:52.313 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/ - null null
+2026-07-05 18:09:52.339 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:09:52.344 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/ - 404 0 null 33.5557ms
+2026-07-05 18:09:52.351 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5055/, Response status code: 404
+2026-07-05 18:09:59.018 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger - null null
+2026-07-05 18:09:59.025 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger - 302 0 null 7.3358ms
+2026-07-05 18:09:59.028 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - null null
+2026-07-05 18:09:59.081 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - 200 null text/html; charset=utf-8 53.009ms
+2026-07-05 18:09:59.170 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/openapi/v1.json - null null
+2026-07-05 18:09:59.175 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:09:59.313 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 18:09:59.316 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/openapi/v1.json - 200 null application/json;charset=utf-8 146.0184ms
+2026-07-05 18:10:42.452 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/api/Operadores - application/json 121
+2026-07-05 18:10:42.456 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 18:10:42.488 -06:00 [INF] Route matched with {action = "PostOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] PostOperador(Operadores.Models.OperadorCarretero) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:10:42.985 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:10:42.993 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.PostOperador (Operadores) in 499.9672ms
+2026-07-05 18:10:42.994 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 18:10:42.996 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 543.1403ms
+2026-07-05 18:10:56.936 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:10:56.938 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:10:56.960 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:10:56.963 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 2.7437ms
+2026-07-05 18:10:56.965 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:10:56.981 -06:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentException: RFC debe ser un valor valido
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 39
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 46
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:10:56.998 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 500 null application/problem+json; charset=utf-8 62.8459ms
+2026-07-05 18:12:21.296 -06:00 [INF] Application is shutting down...
+2026-07-05 18:12:29.883 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:12:29.920 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:12:29.921 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:12:29.921 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:12:33.016 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:12:33.042 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:12:33.047 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:12:33.076 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:12:33.092 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 11.6096ms
+2026-07-05 18:12:33.094 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:12:33.137 -06:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentException: RFC debe ser un valor valido
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 41
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:12:33.160 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 500 null application/problem+json; charset=utf-8 145.5857ms
+2026-07-05 18:13:38.369 -06:00 [INF] Application is shutting down...
+2026-07-05 18:13:46.298 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:13:46.333 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:13:46.334 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:13:46.335 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:13:50.923 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:13:50.949 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:13:50.953 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:13:50.981 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:13:51.862 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:13:51.888 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 901.3457ms
+2026-07-05 18:13:51.890 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:13:51.894 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 200 null application/json; charset=utf-8 972.1068ms
+2026-07-05 18:14:08.360 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1234567822 - null null
+2026-07-05 18:14:08.363 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:08.364 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:14:08.375 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 9.2246ms
+2026-07-05 18:14:08.377 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:08.398 -06:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: No se ha encontrado ningun registro con el RFC dado
+   at Operadores.Repositories.OperadoresOracleRepository.ObtenerUnoPorRfcAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Repositories\OperadoresOracleRepository.cs:line 59
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 37
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:14:08.413 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1234567822 - 500 null application/problem+json; charset=utf-8 53.705ms
+2026-07-05 18:14:18.479 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS123456782 - null null
+2026-07-05 18:14:18.482 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:18.489 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:14:18.493 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 2.979ms
+2026-07-05 18:14:18.494 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:18.496 -06:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: No se ha encontrado ningun registro con el RFC dado
+   at Operadores.Repositories.OperadoresOracleRepository.ObtenerUnoPorRfcAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Repositories\OperadoresOracleRepository.cs:line 59
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 37
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:14:18.499 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS123456782 - 500 null application/problem+json; charset=utf-8 19.7291ms
+2026-07-05 18:14:39.063 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:14:39.065 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:39.066 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:14:39.072 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:14:39.076 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 5.4927ms
+2026-07-05 18:14:39.080 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:14:39.083 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 200 null application/json; charset=utf-8 19.305ms
+2026-07-05 18:15:04.685 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores - null null
+2026-07-05 18:15:04.687 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 18:15:04.695 -06:00 [INF] Route matched with {action = "GetOperadores", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Operadores.Models.OperadorCarretero]]] GetOperadores() on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:15:04.754 -06:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Operadores.Models.OperadorCarretero, Operadores, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-05 18:15:04.756 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperadores (Operadores) in 60.1405ms
+2026-07-05 18:15:04.758 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 18:15:04.759 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 73.8474ms
+2026-07-05 18:15:16.070 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:15:16.072 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:15:16.073 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:15:16.118 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:15:16.118 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 44.0154ms
+2026-07-05 18:15:16.119 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:15:16.120 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 200 null application/json; charset=utf-8 49.7162ms
+2026-07-05 18:15:34.724 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:15:34.725 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:15:34.732 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:15:34.735 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:15:34.738 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 4.3711ms
+2026-07-05 18:15:34.740 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:15:34.741 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 200 null application/json; charset=utf-8 17.2985ms
+2026-07-05 18:16:47.606 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345672 - null null
+2026-07-05 18:16:47.608 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:16:47.609 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:16:47.617 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 7.2225ms
+2026-07-05 18:16:47.620 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:16:47.621 -06:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: No se ha encontrado ningun registro con el RFC dado
+   at Operadores.Repositories.OperadoresOracleRepository.ObtenerUnoPorRfcAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Repositories\OperadoresOracleRepository.cs:line 59
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 37
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:16:47.623 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345672 - 500 null application/problem+json; charset=utf-8 17.1798ms
+2026-07-05 18:58:10.171 -06:00 [INF] Application is shutting down...
+2026-07-05 18:58:20.752 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 18:58:20.785 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 18:58:20.786 -06:00 [INF] Hosting environment: Development
+2026-07-05 18:58:20.787 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 18:58:25.892 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345672 - null null
+2026-07-05 18:58:25.920 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 18:58:25.923 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:58:25.951 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:58:26.481 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 526.029ms
+2026-07-05 18:58:26.484 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:58:26.490 -06:00 [ERR] Ocurrió una excepción controlada por el GlobalExceptionHandler.
+System.Collections.Generic.KeyNotFoundException: No se encontró ningun registro con el RFC dado.
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 45
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:58:26.525 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345672 - 404 null application/json; charset=utf-8 634.5141ms
+2026-07-05 18:58:51.657 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - null null
+2026-07-05 18:58:51.661 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:58:51.661 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:58:51.690 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 18:58:51.710 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 46.3307ms
+2026-07-05 18:58:51.711 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:58:51.712 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678 - 200 null application/json; charset=utf-8 55.1298ms
+2026-07-05 18:59:13.662 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678222 - null null
+2026-07-05 18:59:13.675 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:59:13.675 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 18:59:13.689 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 12.7594ms
+2026-07-05 18:59:13.690 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 18:59:13.692 -06:00 [ERR] Ocurrió una excepción controlada por el GlobalExceptionHandler.
+System.Collections.Generic.KeyNotFoundException: No se encontró ningun registro con el RFC dado.
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 45
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 18:59:13.695 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678222 - 404 null application/json; charset=utf-8 33.3514ms
+2026-07-05 19:02:41.657 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678222 - null null
+2026-07-05 19:02:41.662 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:02:41.667 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:02:41.673 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 1.9234ms
+2026-07-05 19:02:41.674 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:02:41.675 -06:00 [ERR] Ocurrió una excepción controlada por el GlobalExceptionHandler.
+System.Collections.Generic.KeyNotFoundException: No se encontró ningun registro con el RFC dado.
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 45
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 44
+   at lambda_method4(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 19:02:41.678 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345678222 - 404 null application/json; charset=utf-8 21.206ms
+2026-07-05 19:35:21.138 -06:00 [INF] Application is shutting down...
+2026-07-05 19:35:35.786 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 19:35:35.820 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 19:35:35.821 -06:00 [INF] Hosting environment: Development
+2026-07-05 19:35:35.822 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 19:35:49.706 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/api/Operadores - application/json 121
+2026-07-05 19:35:49.739 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 19:35:49.744 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 19:35:49.782 -06:00 [INF] Route matched with {action = "PostOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] PostOperador(Operadores.DTOs.CrearOperadorDto) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:35:50.286 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 19:35:50.298 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.PostOperador (Operadores) in 511.3005ms
+2026-07-05 19:35:50.300 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 19:35:50.305 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 600.8912ms
+2026-07-05 19:39:36.643 -06:00 [INF] Application is shutting down...
+2026-07-05 19:39:44.551 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 19:39:44.588 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 19:39:44.589 -06:00 [INF] Hosting environment: Development
+2026-07-05 19:39:44.589 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 19:39:49.620 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/api/Operadores - application/json 121
+2026-07-05 19:39:49.649 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 19:39:49.653 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 19:39:49.685 -06:00 [INF] Route matched with {action = "PostOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] PostOperador(Operadores.DTOs.CrearOperadorDto) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:39:50.197 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 19:39:50.209 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.PostOperador (Operadores) in 518.9987ms
+2026-07-05 19:39:50.211 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.PostOperador (Operadores)'
+2026-07-05 19:39:50.215 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 596.9604ms
+2026-07-05 19:40:02.029 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345679 - null null
+2026-07-05 19:40:02.032 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:40:02.040 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:40:02.124 -06:00 [INF] Executing ObjectResult, writing value of type 'Operadores.Models.OperadorCarretero'.
+2026-07-05 19:40:02.125 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 84.2151ms
+2026-07-05 19:40:02.127 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:40:02.128 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS12345679 - 200 null application/json; charset=utf-8 99.8914ms
+2026-07-05 19:40:08.238 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1234567 - null null
+2026-07-05 19:40:08.240 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:40:08.249 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:40:08.256 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 4.8366ms
+2026-07-05 19:40:08.257 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:40:08.260 -06:00 [ERR] Ocurrió una excepción controlada por el GlobalExceptionHandler.
+System.Collections.Generic.KeyNotFoundException: No se encontró ningun registro con el RFC dado.
+   at Operadores.Services.OperadoresService.ObtenerOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 52
+   at Operadores.Controllers.OperadoresController.GetOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 46
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 19:40:08.288 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1234567 - 404 null application/json; charset=utf-8 50.002ms
+2026-07-05 19:41:28.966 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1322312312321321 - null null
+2026-07-05 19:41:28.968 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:41:28.977 -06:00 [INF] Route matched with {action = "GetOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Operadores.Models.OperadorCarretero]] GetOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 19:41:28.982 -06:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-07-05 19:41:28.995 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperador (Operadores) in 14.2819ms
+2026-07-05 19:41:28.996 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperador (Operadores)'
+2026-07-05 19:41:28.998 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores/LUIS1322312312321321 - 400 null application/problem+json; charset=utf-8 31.2339ms
+2026-07-05 20:02:15.199 -06:00 [INF] Application is shutting down...
+2026-07-05 20:02:31.767 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 20:02:31.800 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 20:02:31.801 -06:00 [INF] Hosting environment: Development
+2026-07-05 20:02:31.801 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 20:03:38.094 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores - null null
+2026-07-05 20:03:38.126 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 20:03:38.129 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 20:03:38.169 -06:00 [INF] Route matched with {action = "GetOperadores", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Operadores.Models.OperadorCarretero]]] GetOperadores() on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 20:03:38.688 -06:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Operadores.Models.OperadorCarretero, Operadores, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-05 20:03:38.720 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperadores (Operadores) in 546.2339ms
+2026-07-05 20:03:38.722 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 20:03:38.727 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 633.7174ms
+2026-07-05 20:03:47.611 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - null null
+2026-07-05 20:03:47.675 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/swagger/index.html?url=/openapi/v1.json - 200 null text/html; charset=utf-8 64.4391ms
+2026-07-05 20:03:47.805 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/openapi/v1.json - null null
+2026-07-05 20:03:47.813 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 20:03:47.936 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-05 20:03:47.938 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/openapi/v1.json - 200 null application/json;charset=utf-8 133.6645ms
+2026-07-05 20:03:54.668 -06:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5055/api/Operadores?rfc=ASDFGHJKL1234 - null null
+2026-07-05 20:03:54.670 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.DeleteOperador (Operadores)'
+2026-07-05 20:03:54.682 -06:00 [INF] Route matched with {action = "DeleteOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] DeleteOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 20:03:54.866 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.DeleteOperador (Operadores) in 182.9437ms
+2026-07-05 20:03:54.867 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.DeleteOperador (Operadores)'
+2026-07-05 20:03:54.870 -06:00 [ERR] Ocurrió una excepción controlada por el GlobalExceptionHandler.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-00904: "RFC": invalid identifier
+https://docs.oracle.com/error-help/db/ora-00904/
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.VerifyExecution(OracleConnectionImpl connectionImpl, Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQueryAsync(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, OracleConnection connection, ENQ_RefAndOutParamArgCtx enq_refOutArgCtx, Boolean isFromEF, Boolean bAsync)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQueryInternalAsync(Boolean bAsync, CancellationToken cancellationToken)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQueryAsyncHelper(CancellationToken cancellationToken)
+   at Operadores.Repositories.OperadoresOracleRepository.EliminarAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Repositories\OperadoresOracleRepository.cs:line 154
+   at Operadores.Services.OperadoresService.EliminarOperadorAsync(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Services\OperadoresService.cs:line 34
+   at Operadores.Controllers.OperadoresController.DeleteOperador(String rfc) in C:\Users\luigi\dotnet\asp\Operadores\Controllers\OperadorController.cs:line 52
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-07-05 20:03:54.890 -06:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5055/api/Operadores?rfc=ASDFGHJKL1234 - 500 null application/json; charset=utf-8 222.2239ms
+2026-07-05 20:09:01.386 -06:00 [INF] Application is shutting down...
+2026-07-05 20:09:08.460 -06:00 [INF] Now listening on: http://localhost:5055
+2026-07-05 20:09:08.494 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 20:09:08.495 -06:00 [INF] Hosting environment: Development
+2026-07-05 20:09:08.496 -06:00 [INF] Content root path: C:\Users\luigi\dotnet\asp\Operadores
+2026-07-05 20:09:11.888 -06:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5055/api/Operadores?rfc=ASDFGHJKL1234 - null null
+2026-07-05 20:09:11.915 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-05 20:09:11.919 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.DeleteOperador (Operadores)'
+2026-07-05 20:09:11.949 -06:00 [INF] Route matched with {action = "DeleteOperador", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] DeleteOperador(System.String) on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 20:09:12.490 -06:00 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2026-07-05 20:09:12.507 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.DeleteOperador (Operadores) in 552.5443ms
+2026-07-05 20:09:12.509 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.DeleteOperador (Operadores)'
+2026-07-05 20:09:12.513 -06:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5055/api/Operadores?rfc=ASDFGHJKL1234 - 200 null application/json; charset=utf-8 627.3306ms
+2026-07-05 20:09:23.574 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/api/Operadores - null null
+2026-07-05 20:09:23.577 -06:00 [INF] Executing endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 20:09:23.586 -06:00 [INF] Route matched with {action = "GetOperadores", controller = "Operadores"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Operadores.Models.OperadorCarretero]]] GetOperadores() on controller Operadores.Controllers.OperadoresController (Operadores).
+2026-07-05 20:09:23.675 -06:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Operadores.Models.OperadorCarretero, Operadores, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-05 20:09:23.694 -06:00 [INF] Executed action Operadores.Controllers.OperadoresController.GetOperadores (Operadores) in 106.4127ms
+2026-07-05 20:09:23.696 -06:00 [INF] Executed endpoint 'Operadores.Controllers.OperadoresController.GetOperadores (Operadores)'
+2026-07-05 20:09:23.697 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/api/Operadores - 200 null application/json; charset=utf-8 124.0815ms
+2026-07-05 20:45:00.324 -06:00 [INF] Application is shutting down...
